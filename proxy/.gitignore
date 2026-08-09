@@ -1,0 +1,10 @@
+SPEECHMATICS_API_KEY
+.env
+node_modules/
+*.log
+# audio recordings (keep keys + big media out of git)
+*.mp3
+*.wav
+*.m4a
+*.ogg
+*.flac

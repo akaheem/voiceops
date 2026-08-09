@@ -1,0 +1,45 @@
+# === VoiceOps — root .gitignore (public repo safe) ===
+# Secrets — NEVER commit. Keys live only in environment variables / host config.
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+SPEECHMATICS_API_KEY
+LLM_API_KEY
+BRIGHT_DATA_API_KEY
+secrets.*
+*.secret
+
+# Node
+node_modules/
+npm-debug.log*
+yarn-error.log*
+*.log
+
+# Audio / media test files (keep large + potentially sensitive recordings out of git)
+*.mp3
+*.wav
+*.m4a
+*.ogg
+*.flac
+*.mp4
+*.mov
+
+# Build / export artifacts
+dist/
+build/
+*.pdf
+*.png
+*.jpg
+*.jpeg
+# (the cover image + deck are generated from the .html source; export locally when submitting)
+# ...but the served social-preview image MUST ship so link previews resolve on the deployed site:
+!proxy/public/og-cover.png
+
+# OS / editor cruft
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
